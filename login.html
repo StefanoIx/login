@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="assets/login.css">
+</head>
+<body>
+    <main class="login-painel">
+        <h1>Login</h1>
+
+       
+        <form class="login-form" method="post">
+            <div class="login-campos">
+                <input type="text" name="username" placeholder="Username" aria-label="Username" autocomplete="username" required>
+                <input type="password" name="password" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+            </div>
+
+            <div class="login-acoes">
+                <label class="lembrar">
+                    <input type="checkbox" name="remember">
+                    Remember me
+                </label>
+                <button type="submit">Login</button>
+                <p class="login-mensagem" role="status"></p>
+                <p>Don't have an account? <a href="#">Register</a></p>
+            </div>
+        </form>
+    </main>
+    <script src="assets/login.js"></script>
+</body>
+</html>

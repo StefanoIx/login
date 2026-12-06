@@ -1,0 +1,147 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Nunito", sans-serif;
+    background-color: #000;
+    color: #fff;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+input,
+button {
+    font: inherit;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.login-painel{
+    width: 100%;
+    max-width: 424px;
+    min-height: 424px;
+    padding: 56px 32px 88px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 37px;
+    border: 1px solid #fff;
+    border-radius: 12px;
+}
+
+.login-form {
+    flex: 1;
+    width: 100%;
+    max-width: 250px;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+}
+
+.login-campos,
+.login-acoes {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+
+.login-campos input{
+   width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #000;
+}
+
+.login-campos input[type="text"],
+.login-campos input[type="password"] {
+    padding-left: 40px;
+    background-repeat: no-repeat;
+    background-position: 12px center;
+    background-size: 18px;
+}
+
+.login-campos input[type="text"] {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23666'%3E%3Ccircle cx='12' cy='7' r='5'/%3E%3Cpath d='M2 22c0-5 4-8 10-8s10 3 10 8z'/%3E%3C/svg%3E");
+}
+
+.login-campos input[type="password"] {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23666'%3E%3Crect x='4' y='10' width='16' height='12' rx='2'/%3E%3Cpath d='M7 10V7a5 5 0 0 1 10 0v3' fill='none' stroke='%23666' stroke-width='2.5'/%3E%3C/svg%3E");
+}
+
+.login-acoes {
+    margin-top: auto;
+    align-items: center;
+}
+
+.lembrar {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+
+.lembrar input {
+    margin: 0;
+}
+
+button {
+    padding: 8px 32px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+/* contorno visível para quem navega pelo teclado */
+input:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #8ab4ff;
+    outline-offset: 2px;
+}
+
+p {
+    margin: 0;
+    text-align: center;
+}
+
+a {
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* enquanto não há mensagem, ela não ocupa espaço */
+.login-mensagem:empty {
+    position: absolute;
+}
